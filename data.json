@@ -1,0 +1,637 @@
+{
+  "images": [
+    {
+      "id": 0,
+      "file": "DE TRABAJO/(2005)_SON-EX_ARGENSOLA-5 (ALICANTE)_(GRUSER).jpg",
+      "category": "DE TRABAJO"
+    },
+    {
+      "id": 1,
+      "file": "DE TRABAJO/(2007-2008)_SON-EX_GAM_(INITEC) (2).jpg",
+      "category": "DE TRABAJO"
+    },
+    {
+      "id": 2,
+      "file": "DE TRABAJO/(2008-2015)_PROSP-SON-EX_A-33_(ACCIONA)BE-8_HORNOS DE LADRILLOS (FdlF).JPG",
+      "category": "DE TRABAJO"
+    },
+    {
+      "id": 3,
+      "file": "DE TRABAJO/(2008-2015)_PROSP-SON-EX_A-33_(ACCIONA)PR-6 (ALMANSA).jpg",
+      "category": "DE TRABAJO"
+    },
+    {
+      "id": 4,
+      "file": "DE TRABAJO/(2008-2015)_PROSP-SON-EX_A-33_(ACCIONA)SONDEOS (VALENCIA).jpg",
+      "category": "DE TRABAJO"
+    },
+    {
+      "id": 5,
+      "file": "DE TRABAJO/(2010)_SON_C-VILLAVIEJA_(ORTIZ).JPG",
+      "category": "DE TRABAJO"
+    },
+    {
+      "id": 6,
+      "file": "DE TRABAJO/(2015) SETI (EL CAMPELLO).JPG",
+      "category": "DE TRABAJO"
+    },
+    {
+      "id": 7,
+      "file": "DE TRABAJO/(2016)_ASG_COLECTOR BENIARJÓ (GANDÍA).JPG",
+      "category": "DE TRABAJO"
+    },
+    {
+      "id": 8,
+      "file": "DE TRABAJO/(2017) ASG COLECTOR 1500 (GANDÍA).JPG",
+      "category": "DE TRABAJO"
+    },
+    {
+      "id": 9,
+      "file": "DE TRABAJO/04_BMC-12_LIMPIEZA MAQUINA (03-01-12)_06.JPG",
+      "category": "DE TRABAJO"
+    },
+    {
+      "id": 10,
+      "file": "DE TRABAJO/09_redimensionar.JPG",
+      "category": "DE TRABAJO"
+    },
+    {
+      "id": 11,
+      "file": "DE TRABAJO/122_(2021) OBSERVATORIOS FORESTALES EN CASTELLÓN (JÉRICA-LA POBLA DE BENIFASSÀ-SOGORB)_SONDEOS (CONSELLERIS D'AGRICULTURA) .jpg",
+      "category": "DE TRABAJO"
+    },
+    {
+      "id": 12,
+      "file": "DE TRABAJO/125_(2021) CALLE CERVANTES 3 DE SANT JOAN D'ALACANT_SONDEOS Y EXCAVACIÓN (PRIVADO).JPG",
+      "category": "DE TRABAJO"
+    },
+    {
+      "id": 13,
+      "file": "DE TRABAJO/2_DE TRABAJO.jpg",
+      "category": "DE TRABAJO"
+    },
+    {
+      "id": 14,
+      "file": "DE TRABAJO/CER-11_TRABAJO_FLOTACION (05-09-11)_06.JPG",
+      "category": "DE TRABAJO"
+    },
+    {
+      "id": 15,
+      "file": "DE TRABAJO/CSR-10_GENERAL2_19.JPG",
+      "category": "DE TRABAJO"
+    },
+    {
+      "id": 16,
+      "file": "DE TRABAJO/Cubrición con geotextil.jpg",
+      "category": "DE TRABAJO"
+    },
+    {
+      "id": 17,
+      "file": "DE TRABAJO/Documentación_fotográfica.JPG",
+      "category": "DE TRABAJO"
+    },
+    {
+      "id": 18,
+      "file": "DE TRABAJO/Excavación de baños árabes.JPG",
+      "category": "DE TRABAJO"
+    },
+    {
+      "id": 19,
+      "file": "DE TRABAJO/Excavación en gasoducto.jpg",
+      "category": "DE TRABAJO"
+    },
+    {
+      "id": 20,
+      "file": "DE TRABAJO/Hallazgo de tinaja medieval.jpg",
+      "category": "DE TRABAJO"
+    },
+    {
+      "id": 21,
+      "file": "DE TRABAJO/Limpieza_de_foso_ibérico.jpg",
+      "category": "DE TRABAJO"
+    },
+    {
+      "id": 22,
+      "file": "DE TRABAJO/Muestras_sedimentológicas.jpg",
+      "category": "DE TRABAJO"
+    },
+    {
+      "id": 23,
+      "file": "DE TRABAJO/P9140232 C.jpg",
+      "category": "DE TRABAJO"
+    },
+    {
+      "id": 24,
+      "file": "DE TRABAJO/POSTA TRABAJO 1.tif",
+      "category": "DE TRABAJO"
+    },
+    {
+      "id": 25,
+      "file": "DE TRABAJO/Prospección_de_mina_de_hierro.JPG",
+      "category": "DE TRABAJO"
+    },
+    {
+      "id": 26,
+      "file": "DE TRABAJO/Tamizado del sedimento.JPG",
+      "category": "DE TRABAJO"
+    },
+    {
+      "id": 27,
+      "file": "EXCAVACIONES/(2005-2007)_SON-EX-SEG_HOTEL PALAS (ALICANTE)_(CAMARA).jpg",
+      "category": "EXCAVACIONES"
+    },
+    {
+      "id": 28,
+      "file": "EXCAVACIONES/(2006)_INF_BENIMAGRELL-45_(AYTO SANT JOAN).jpg",
+      "category": "EXCAVACIONES"
+    },
+    {
+      "id": 29,
+      "file": "EXCAVACIONES/(2006-2007)_EX_CAMI LA BOLA (XATIVA)_(CONSRASER)_FALTA CB39-07.jpg",
+      "category": "EXCAVACIONES"
+    },
+    {
+      "id": 30,
+      "file": "EXCAVACIONES/(2006-2007)_FSM-EM (EL CAMPELLO)_(DRAGADOS).jpg",
+      "category": "EXCAVACIONES"
+    },
+    {
+      "id": 31,
+      "file": "EXCAVACIONES/(2007-2008)_EX_VIRGEN DE BELEN (ALICANTE)_(REYSOR).jpg",
+      "category": "EXCAVACIONES"
+    },
+    {
+      "id": 32,
+      "file": "EXCAVACIONES/(2008-2015)_PROSP-SON-EX_A-33_(ACCIONA).JPG",
+      "category": "EXCAVACIONES"
+    },
+    {
+      "id": 33,
+      "file": "EXCAVACIONES/(2008-2015)_PROSP-SON-EX_A-33_(ACCIONA)EX-4_LA CERVERA (FdlF).JPG",
+      "category": "EXCAVACIONES"
+    },
+    {
+      "id": 34,
+      "file": "EXCAVACIONES/(2009)_SON-EX_ALTEA LA VELLA_(VV.PP)03_CALLE SANT JOAN 2.jpg",
+      "category": "EXCAVACIONES"
+    },
+    {
+      "id": 35,
+      "file": "EXCAVACIONES/(2010)_SEG_C-OLIMPO_(SERRANOS-ECISA).jpg",
+      "category": "EXCAVACIONES"
+    },
+    {
+      "id": 36,
+      "file": "EXCAVACIONES/(2012)_GASOLINERA LA VIÑA_(COOPERATIVA).JPG",
+      "category": "EXCAVACIONES"
+    },
+    {
+      "id": 37,
+      "file": "EXCAVACIONES/(2013) excav AB.jpg",
+      "category": "EXCAVACIONES"
+    },
+    {
+      "id": 38,
+      "file": "EXCAVACIONES/(2013)_PLAZA DE LA FRUTA_(ELCHE).JPG",
+      "category": "EXCAVACIONES"
+    },
+    {
+      "id": 39,
+      "file": "EXCAVACIONES/(2015)_ASG (GANDIA).JPG",
+      "category": "EXCAVACIONES"
+    },
+    {
+      "id": 40,
+      "file": "EXCAVACIONES/(2015)_ERMITA SANT GAIETÀ (CREVILLENT).jpg",
+      "category": "EXCAVACIONES"
+    },
+    {
+      "id": 41,
+      "file": "EXCAVACIONES/(2017) GLORIETA 2 (GANDÍA).JPG",
+      "category": "EXCAVACIONES"
+    },
+    {
+      "id": 43,
+      "file": "EXCAVACIONES/(2018) DENIA.JPG",
+      "category": "EXCAVACIONES"
+    },
+    {
+      "id": 44,
+      "file": "EXCAVACIONES/(2018) SANT ISIDRE (VINARÒS).jpg",
+      "category": "EXCAVACIONES"
+    },
+    {
+      "id": 45,
+      "file": "EXCAVACIONES/(2019-2020)_EL FORTÍ_(VINARÒS)_(AYUNTAMIENTO DE VINARÒS).JPG",
+      "category": "EXCAVACIONES"
+    },
+    {
+      "id": 46,
+      "file": "EXCAVACIONES/(2020) ERMITA DE TIBI (TIBI).JPG",
+      "category": "EXCAVACIONES"
+    },
+    {
+      "id": 47,
+      "file": "EXCAVACIONES/123b_CALLE SANTA BÁBARA 6 (ALICANTE)_SONDEOS Y EXCAVACIÓN (PRIVADO)_redimensionar.jpg",
+      "category": "EXCAVACIONES"
+    },
+    {
+      "id": 48,
+      "file": "EXCAVACIONES/132_(2022) CALLE FILET DE FORA 9-15 DE ELCHE (ALICANTE)_SONDEOS Y EXCAVACIÓN (CAUCE IMPERIAL S.L.).jpg",
+      "category": "EXCAVACIONES"
+    },
+    {
+      "id": 49,
+      "file": "EXCAVACIONES/180.JPG",
+      "category": "EXCAVACIONES"
+    },
+    {
+      "id": 50,
+      "file": "EXCAVACIONES/7_2.jpg",
+      "category": "EXCAVACIONES"
+    },
+    {
+      "id": 51,
+      "file": "EXCAVACIONES/Excavación_en_extensión.JPG",
+      "category": "EXCAVACIONES"
+    },
+    {
+      "id": 52,
+      "file": "EXCAVACIONES/Frontal.jpg",
+      "category": "EXCAVACIONES"
+    },
+    {
+      "id": 53,
+      "file": "EXCAVACIONES/IMG_8159.JPG",
+      "category": "EXCAVACIONES"
+    },
+    {
+      "id": 54,
+      "file": "EXCAVACIONES/UE2032(1) 01.jpg",
+      "category": "EXCAVACIONES"
+    },
+    {
+      "id": 55,
+      "file": "HALLAZGOS/(2004)_SON-EX_CERRO BALSAS (ALICANTE)_(NOZAR).jpg",
+      "category": "HALLAZGOS"
+    },
+    {
+      "id": 56,
+      "file": "HALLAZGOS/(2018)_LA CERVERA_PORTAL DE VALENCIA 68_(LA FONT DE LA FIGUERA)_(COOPERTIVA LA VIÑA)_sirena.jpg",
+      "category": "HALLAZGOS"
+    },
+    {
+      "id": 57,
+      "file": "HALLAZGOS/(2021-23) SEGUIMIENTO CATAROJA (INGEMED).jpg",
+      "category": "HALLAZGOS"
+    },
+    {
+      "id": 58,
+      "file": "HALLAZGOS/(2023) CANALIZACIÓN POLIDEPORTIVO (LA FONT DE LA FIGUERA).jpg",
+      "category": "HALLAZGOS"
+    },
+    {
+      "id": 59,
+      "file": "HALLAZGOS/00_1_PORTADA.jpg",
+      "category": "HALLAZGOS"
+    },
+    {
+      "id": 60,
+      "file": "HALLAZGOS/00_2_INDICE.jpg",
+      "category": "HALLAZGOS"
+    },
+    {
+      "id": 61,
+      "file": "HALLAZGOS/01_PORTADA.JPG",
+      "category": "HALLAZGOS"
+    },
+    {
+      "id": 62,
+      "file": "HALLAZGOS/03_CA35-14_UE17_57_(02).JPG",
+      "category": "HALLAZGOS"
+    },
+    {
+      "id": 63,
+      "file": "HALLAZGOS/06_CA35-14_UE17_92_(03).JPG",
+      "category": "HALLAZGOS"
+    },
+    {
+      "id": 64,
+      "file": "HALLAZGOS/09_CA35-14_UE17_91-03_(04).JPG",
+      "category": "HALLAZGOS"
+    },
+    {
+      "id": 65,
+      "file": "HALLAZGOS/170.JPG",
+      "category": "HALLAZGOS"
+    },
+    {
+      "id": 66,
+      "file": "HALLAZGOS/27.jpg",
+      "category": "HALLAZGOS"
+    },
+    {
+      "id": 67,
+      "file": "HALLAZGOS/45_CA35-14_UE33_06_(02)_T.jpg",
+      "category": "HALLAZGOS"
+    },
+    {
+      "id": 68,
+      "file": "HALLAZGOS/50_CA35-14_UE17_118_(03).JPG",
+      "category": "HALLAZGOS"
+    },
+    {
+      "id": 69,
+      "file": "HALLAZGOS/CANDIL 2_UE1100_CON ESCALA.jpg",
+      "category": "HALLAZGOS"
+    },
+    {
+      "id": 70,
+      "file": "HALLAZGOS/CER-11_S1_UE1026-10 BOTELLITA_SIN ESCALA.jpg",
+      "category": "HALLAZGOS"
+    },
+    {
+      "id": 71,
+      "file": "HALLAZGOS/CER-11_S1_UE1052-31_PESA TELAR_SIN ESCALA.jpg",
+      "category": "HALLAZGOS"
+    },
+    {
+      "id": 72,
+      "file": "HALLAZGOS/CER-11_S1_UE1052-32_PENDIENTE BRONCE_SIN ESCALA.jpg",
+      "category": "HALLAZGOS"
+    },
+    {
+      "id": 73,
+      "file": "HALLAZGOS/CER-11_S1_UE1066-1_FIBULA_SIN ESCALA.jpg",
+      "category": "HALLAZGOS"
+    },
+    {
+      "id": 74,
+      "file": "HALLAZGOS/CER-11_S3_UE3001-119_TERRACOTA_COMPLETA_SIN ESCALA.jpg",
+      "category": "HALLAZGOS"
+    },
+    {
+      "id": 75,
+      "file": "HALLAZGOS/CER-11_S3_UE3001-18_COCINA ESTAMPILLADA_DETALLE SIN ESCALA.jpg",
+      "category": "HALLAZGOS"
+    },
+    {
+      "id": 76,
+      "file": "HALLAZGOS/CER-11_S3_UE3086_VIDRIO_1_SIN ESCALA.jpg",
+      "category": "HALLAZGOS"
+    },
+    {
+      "id": 77,
+      "file": "HALLAZGOS/CL-12_2004-01(5)_SIN ESCALA.jpg",
+      "category": "HALLAZGOS"
+    },
+    {
+      "id": 78,
+      "file": "HALLAZGOS/Escudilla medieval c.jpg",
+      "category": "HALLAZGOS"
+    },
+    {
+      "id": 79,
+      "file": "HALLAZGOS/F22_DETALLE_TB22_3.JPG",
+      "category": "HALLAZGOS"
+    },
+    {
+      "id": 80,
+      "file": "HALLAZGOS/Jarra islámica c.JPG",
+      "category": "HALLAZGOS"
+    },
+    {
+      "id": 81,
+      "file": "HALLAZGOS/PLATO CERAMICA XVI.jpg",
+      "category": "HALLAZGOS"
+    },
+    {
+      "id": 82,
+      "file": "HALLAZGOS/Plato italiano.jpg",
+      "category": "HALLAZGOS"
+    },
+    {
+      "id": 83,
+      "file": "HALLAZGOS/PLF14-1043_01_02_CON ESCALA.jpg",
+      "category": "HALLAZGOS"
+    },
+    {
+      "id": 84,
+      "file": "HALLAZGOS/PLF14-1073-02_04_CON ESCALA.jpg",
+      "category": "HALLAZGOS"
+    },
+    {
+      "id": 85,
+      "file": "HALLAZGOS/TERRACOTA DE TUERIS (CABRAFIC II EL CAMPELLO ALICANTE).jpg",
+      "category": "HALLAZGOS"
+    },
+    {
+      "id": 86,
+      "file": "HALLAZGOS/Terracota zoomorfa ibérica 2.jpg",
+      "category": "HALLAZGOS"
+    },
+    {
+      "id": 87,
+      "file": "HALLAZGOS/TERRACOTA_UE1052_CON ESCALA.jpg",
+      "category": "HALLAZGOS"
+    },
+    {
+      "id": 88,
+      "file": "HALLAZGOS/TERRACOTA_UE1100_CON ESCALA.jpg",
+      "category": "HALLAZGOS"
+    },
+    {
+      "id": 89,
+      "file": "HALLAZGOS/U. E. 329_ (43).JPG",
+      "category": "HALLAZGOS"
+    },
+    {
+      "id": 90,
+      "file": "HALLAZGOS/UE2026(TINAJA MARCA b) 04.jpg",
+      "category": "HALLAZGOS"
+    },
+    {
+      "id": 91,
+      "file": "HALLAZGOS/_(2008) FALDETES.JPG",
+      "category": "HALLAZGOS"
+    },
+    {
+      "id": 92,
+      "file": "LOGOTIPO/LOGOTIPO ESTRATS.jpg",
+      "category": "LOGOTIPO"
+    }
+  ],
+  "publications": [
+    {
+      "id": 20,
+      "year": 2026,
+      "title": "Ritos para el más allá en la Illeta del Banyets (El Campello, Alicante)",
+      "pdf": "https://drive.google.com/file/d/18IAE8GuZLhPZwi8g29IhmMpDey7jjm9e/view?usp=drive_link",
+      "cover": "assets/pub-20.webp",
+      "pages": 26,
+      "size": 3.4
+    },
+    {
+      "id": 19,
+      "year": 2026,
+      "title": "Nuevos datos del enterramiento humano de la Illa Gran (islas Columbretes, Castellón)",
+      "pdf": "https://drive.google.com/file/d/1Pfmow9S-VboUxs6u9SDkGKqfmXdXJ6oJ/view?usp=drive_link",
+      "cover": "assets/pub-19.webp",
+      "pages": 23,
+      "size": 0.8
+    },
+    {
+      "id": 18,
+      "year": 2026,
+      "title": "Los asentamientos íberos costeros. A propósito del yacimiento de Altet de Sòl de Riu, Vinaròs",
+      "pdf": "https://drive.google.com/file/d/18t7fmggPO7O4gcV_UaAxx2JyeslBBvEm/view?usp=drive_link",
+      "cover": "assets/pub-18.webp",
+      "pages": 24,
+      "size": 0.8
+    },
+    {
+      "id": 17,
+      "year": 2025,
+      "title": "Los quinarios de Sesars. un nuevo ejemplar procedente del Hostalot-Ildum (Vilanova d’Alcolea, Castelló)",
+      "pdf": "https://drive.google.com/file/d/1uOPlehPLcI_UwmsCHHJ8y-2sdCBIQ7iA/view?usp=drive_link",
+      "cover": "assets/pub-17.webp",
+      "pages": 6,
+      "size": 0.7
+    },
+    {
+      "id": 16,
+      "year": 2024,
+      "title": "Comunidades rurales del Hierro Antiguo y época Andalusí en Benicarló (Castelló). El Mas de Fabra",
+      "pdf": "https://drive.google.com/file/d/1vvkRKjaChBugpy9hrqHCZQ-wb9yYZs0M/view?usp=drive_link",
+      "cover": "assets/pub-16.webp",
+      "pages": 204,
+      "size": 143
+    },
+    {
+      "id": 15,
+      "year": 2024,
+      "title": "Broche de plata con iconografía de la fundación de Roma recuperado en la mansio Ildum (Vilanova d’Alcolea, Castelló)",
+      "pdf": "https://drive.google.com/file/d/1tzfjR9uU9dmL3Je264XTyKBFKwrmP3q4/view?usp=drive_link",
+      "cover": "assets/pub-15.webp",
+      "pages": 26,
+      "size": 5.5
+    },
+    {
+      "id": 14,
+      "year": 2023,
+      "title": "Saddle querns and rotary mills from the Iron Age site of La Cervera (La Font de la Figuera, Valencia, Spain)",
+      "pdf": "https://drive.google.com/file/d/19r4B6T8csFokgMZcnwM8lCgBv3gxH8jJ/view?usp=drive_link",
+      "cover": "assets/pub-14.webp",
+      "pages": 19,
+      "size": 2.0
+    },
+    {
+      "id": 13,
+      "year": 2022,
+      "title": "Un testimonio de la producción de brea en la protohistoria de la península ibérica el horno de la Illeta dels Banyets (El Campello, Alicante)",
+      "pdf": "https://drive.google.com/file/d/1KAfOTi-DLTZKKkf9-tSejNWLMfrBawzn/view?usp=drive_link",
+      "cover": "assets/pub-13.webp",
+      "pages": 36,
+      "size": 11.7
+    },
+    {
+      "id": 11,
+      "year": 2022,
+      "title": "El conjunto de esculturas ibéricas de La Cervera (La Font de la Figuera, Valencia)",
+      "pdf": "https://drive.google.com/file/d/1oMtXyQedi-BisxJ7KnP9ZOohRb0f88Wv/view?usp=drive_link",
+      "cover": "assets/pub-11.webp",
+      "pages": 21,
+      "size": 5.8
+    },
+    {
+      "id": 10,
+      "year": 2021,
+      "title": "El Fortí de Vinaròs (1669-1837). Un reducto frente al mar",
+      "pdf": "https://drive.google.com/file/d/1_WxxGyGI4U-vt9Swb8EVXcrH2rA9VvdZ/view?usp=drive_link",
+      "cover": "assets/pub-10.webp",
+      "pages": 20,
+      "size": 10.9
+    },
+    {
+      "id": 9,
+      "year": 2021,
+      "title": "Bancales de la edad del hierro en el sureste de la península ibérica. El Ramblar (La Font de la Figuera, Valencia)",
+      "pdf": "https://drive.google.com/file/d/1CblVC2msLSpC-p955eg4ebNyrJelkYke/view?usp=drive_link",
+      "cover": "assets/pub-9.webp",
+      "pages": 24,
+      "size": 4.0
+    },
+    {
+      "id": 8,
+      "year": 2020,
+      "title": "Els Banys àrabs d'Elx (segles XI-XVI). Una lectura des de l'arqueologia i les fonts documentals (Elx - Alacant)",
+      "pdf": "https://drive.google.com/file/d/1X7TMf0pq0lq0sqeXmzyd7mKZJ2GsSPPl/view?usp=drive_link",
+      "cover": "assets/pub-8.webp",
+      "pages": 30,
+      "size": 0.7
+    },
+    {
+      "id": 7,
+      "year": 2018,
+      "title": "Excavaciones arqueológicas en el yacimiento de la Cervera (La Font de la Figuera - València)",
+      "pdf": "https://drive.google.com/file/d/1fJb0WVhXNKPboeA4u5xpAVgxicQ5f357/view?usp=drive_link",
+      "cover": "assets/pub-7.webp",
+      "pages": 21,
+      "size": 1.6
+    },
+    {
+      "id": 6,
+      "year": 2017,
+      "title": "El fortín de Aigües Baixes y la vigilancia del litoral contestano en época ibérica (El Campello - Alicante)",
+      "pdf": "https://drive.google.com/file/d/14n4vxyjug02G734pB2u32iUrzTVl0caX/view?usp=drive_link",
+      "cover": "assets/pub-6.webp",
+      "pages": 33,
+      "size": 9.5
+    },
+    {
+      "id": 4,
+      "year": 2013,
+      "title": "Nuevos indicios de la posta de Turres (La Font de la Figuera - València)",
+      "pdf": "https://drive.google.com/file/d/1ENie_IymISy8yvWXL33A6THOsO5yGP4R/view?usp=drive_link",
+      "cover": "assets/pub-4.webp",
+      "pages": 5,
+      "size": 0.4
+    },
+    {
+      "id": 3,
+      "year": 2013,
+      "title": "Nuevas aportaciones al horizonte del Bronze final de La Vital (Gandia - València)",
+      "pdf": "https://drive.google.com/file/d/1WKQv5NUTPC6VODGZDQJKUTuEVzeUMY6o/view?usp=drive_link",
+      "cover": "assets/pub-3.webp",
+      "pages": 22,
+      "size": 2.0
+    },
+    {
+      "id": 2,
+      "year": 2013,
+      "title": "El Foso ibérico de la Cervera (La Font de la Figuera - València)",
+      "pdf": "https://drive.google.com/file/d/18bQdYEUVR2yxBt7HzLEuBulhzjOxTZ1-/view?usp=drive_link",
+      "cover": "assets/pub-2.webp",
+      "pages": 17,
+      "size": 11.5
+    },
+    {
+      "id": 1,
+      "year": 2012,
+      "title": "Al pie de la vía Augusta. El yacimiento romano de Faldetes (Moixent - València)",
+      "pdf": "https://drive.google.com/file/d/1K0TaOTNJgiJs5PnShf61Z9yQlZSs0Yo2/view?usp=drive_link",
+      "cover": "assets/pub-1.webp",
+      "pages": 166,
+      "size": 24.9
+    },
+    {
+      "id": 0,
+      "year": 2009,
+      "title": "Dues estructures neolítiques al jaciment de Casa Garrido Nord (Moixent - València)",
+      "pdf": "https://drive.google.com/file/d/172BjV1UyxpHv54tJKxTIqHFxF9lCB6CR/view?usp=drive_link",
+      "cover": "assets/pub-0.webp",
+      "pages": 6,
+      "size": 0.3
+    }
+  ]
+}
