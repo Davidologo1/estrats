@@ -463,6 +463,15 @@
   ],
   "publications": [
     {
+      "id": 21,
+      "year": 2026,
+      "title": "Nuevas aportaciones a la cronología constructiva de la torre de la iglesia del Salvador de Mutxamel (Alicante, España)",
+      "pdf": "https://drive.google.com/file/d/1w-Ttn2kSpthROPAdyyiIoW2IBZgioIdn/view?usp=drive_link",
+      "cover": "assets/pub-21.webp",
+      "pages": 19,
+      "size": 3.1
+    },
+    {
       "id": 20,
       "year": 2026,
       "title": "Ritos para el más allá en la Illeta del Banyets (El Campello, Alicante)",
