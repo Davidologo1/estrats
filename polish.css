@@ -172,3 +172,5 @@ a.tab{text-decoration:none;display:inline-block}
 .more-link:hover{color:var(--ink,#111)}
 
 .pub-group[hidden]{display:none!important}
+
+.brand strong .hero-st{color:#c50606}
