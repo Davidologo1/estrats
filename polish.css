@@ -175,3 +175,10 @@ a.tab{text-decoration:none;display:inline-block}
 
 .brand strong .hero-st{color:#c50606}
 .brand strong{color:#6e0f1a}
+
+.publications-stack{gap:8px}
+.publications-stack>.pub-group{margin-bottom:0}
+.publications-stack>.pub-group>summary{margin:0 0 16px}
+.publications-stack>.pub-group+.pub-group{padding-top:20px;border-top:1px solid rgba(0,0,0,.08)}
+.publications-stack .more-wrap{margin-top:12px;text-align:left}
+.more-wrap[hidden]{display:none!important}
