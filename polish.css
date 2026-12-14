@@ -170,3 +170,5 @@ a.tab{text-decoration:none;display:inline-block}
 .more-wrap{margin-top:28px;text-align:center}
 .more-link{background:none;border:0;padding:6px 0;font:inherit;font-size:14px;color:var(--muted,#777);text-decoration:underline;text-underline-offset:4px;cursor:pointer}
 .more-link:hover{color:var(--ink,#111)}
+
+.pub-group[hidden]{display:none!important}
