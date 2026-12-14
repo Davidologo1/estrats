@@ -187,3 +187,5 @@ a.tab{text-decoration:none;display:inline-block}
 .publications-stack>.pub-group+.pub-group{padding-top:14px;margin-top:14px}
 .publications-stack .more-wrap{margin-top:6px}
 .contact-email .mail-st{color:#c50606}
+.contact-email .mail-text{display:inline;color:inherit}
+.contact-email .mail-st{display:inline;font-weight:inherit}
