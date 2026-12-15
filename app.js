@@ -15,10 +15,10 @@ function startHeroSlideshow(images){
  const hero=$('.hero--slideshow');if(!hero)return;const photos=images.filter(p=>p.category!=='LOGOTIPO');if(photos.length<2)return;
  const layers=[...hero.querySelectorAll('.hero-slide')],caption=hero.querySelector('.hero-photo-caption'),control=hero.querySelector('.hero-pause');let active=0,current=33,queue=[],next=null,loadToken=0,paused=false,inView=true;
  const shuffled=items=>{const result=[...items];for(let i=result.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[result[i],result[j]]=[result[j],result[i]]}return result};queue=shuffled(photos.filter(p=>p.id!==current));
- function updateText(){caption.textContent=captionFor(current);control.setAttribute('aria-pressed',String(paused));control.setAttribute('aria-label',T(paused?'hero.resumeLabel':'hero.pauseLabel'));control.innerHTML=T(paused?'hero.resume':'hero.pause')}
+ function updateText(){caption.textContent=captionFor(current);if(!control)return;control.setAttribute('aria-pressed',String(paused));control.setAttribute('aria-label',T(paused?'hero.resumeLabel':'hero.pauseLabel'));control.innerHTML=T(paused?'hero.resume':'hero.pause')}
  function prepare(){if(!queue.length){queue=shuffled(photos);if(queue[0].id===current)[queue[0],queue[1]]=[queue[1],queue[0]]}const photo=queue.shift(),preload=new Image(),token=++loadToken;next=null;preload.decoding='async';preload.onload=async()=>{try{await preload.decode()}catch{}if(token===loadToken)next={photo,preload}};preload.onerror=()=>{if(token===loadToken)prepare()};preload.src=`assets/image-${photo.id}.webp`}
  function advance(){if(paused||!inView||document.hidden||!next)return;const ready=next;next=null;const incoming=1-active;layers[incoming].src=ready.preload.src;layers[incoming].classList.add('is-active');layers[active].classList.remove('is-active');active=incoming;current=ready.photo.id;updateText();prepare()}
- control.addEventListener('click',()=>{paused=!paused;updateText()});if('IntersectionObserver'in window)new IntersectionObserver(entries=>{inView=entries[0].isIntersecting},{threshold:.05}).observe(hero);refreshers.push(updateText);updateText();prepare();setInterval(advance,4000);
+ if(control)control.addEventListener('click',()=>{paused=!paused;updateText()});if('IntersectionObserver'in window)new IntersectionObserver(entries=>{inView=entries[0].isIntersecting},{threshold:.05}).observe(hero);refreshers.push(updateText);updateText();prepare();setInterval(advance,4000);
 }
 function centerContact(behavior='auto'){
  if(location.hash!=='#contacto')return;
